@@ -16,6 +16,7 @@ set -g __fish_git_prompt_show_informative_status 1
 
 # Abbreviations
 abbr -a be bundle exec
+abbr -a bi bundle install
 abbr -a bri brew install
 abbr -a brls brew list
 abbr -a bruz brew uninstall --zap
