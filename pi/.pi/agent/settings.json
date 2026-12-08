@@ -4,10 +4,11 @@
   "packages": [
     "npm:@juicesharp/rpiv-ask-user-question",
     "npm:pi-subagents",
-    "npm:pi-simplify",
-    "npm:pi-multi-account",
-    "npm:@juicesharp/rpiv-todo",
     "npm:pi-web-access",
+    "npm:@juicesharp/rpiv-todo",
+    "npm:@juanbenjumea/pi-dynamic-footer",
+    "npm:@mobrienv/pi-tidy-tools",
     "npm:pi-memory"
-  ]
+  ],
+  "hideThinkingBlock": true
 }
