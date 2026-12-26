@@ -27,10 +27,6 @@ prune = true
 
 [mba]
 inherit = "base"
-backup.host = "atipugin-mba"
-forget.host = "atipugin-mba"
 
 [mbp]
 inherit = "base"
-backup.host = "atipugin-mbp"
-forget.host = "atipugin-mbp"
