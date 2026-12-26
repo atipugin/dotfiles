@@ -1,0 +1,36 @@
+version = "1"
+
+[base]
+env-file = "{{ .Profile.Name }}.env"
+compression = "max"
+cleanup-cache = true
+
+[base.backup]
+source = ["~/.config", "~/.dotfiles"]
+files-from = "{{ .Profile.Name }}.files"
+exclude-caches = true
+exclude = [".DS_Store", ".localized", ".venv", "cache", "logs", "node_modules"]
+schedule = "hourly"
+schedule-log = "~/.local/state/resticprofile/backup.log"
+schedule-capture-environment = []
+
+[[base.backup.send-after]]
+url = "$CRONITOR_URL"
+
+[base.forget]
+keep-within-hourly = "1d"
+keep-within-daily = "7d"
+keep-within-weekly = "1m"
+keep-within-monthly = "1y"
+keep-within-yearly = "100y"
+prune = true
+
+[mba]
+inherit = "base"
+backup.host = "atipugin-mba"
+forget.host = "atipugin-mba"
+
+[mbp]
+inherit = "base"
+backup.host = "atipugin-mbp"
+forget.host = "atipugin-mbp"
