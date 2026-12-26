@@ -4,6 +4,7 @@ version = "1"
 env-file = "{{ .Profile.Name }}.env"
 compression = "max"
 cleanup-cache = true
+force-inactive-lock = true
 
 [base.backup]
 source = ["~/.config", "~/.dotfiles"]
